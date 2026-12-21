@@ -58,6 +58,8 @@ Getting finished work merged.
 
 - **[babysit-pr](./skills/delivery/babysit-pr/SKILL.md)** — Drive a PR/MR to green. A loop, not a report: poll the remote, read the full CI finding, fix, push, poll again, and only hand back once there are no conflicts and the pipeline passes.
 
+- **[ship-it](./skills/delivery/ship-it/SKILL.md)** — Own a request from "ship it" to a merged PR, without you watching: finish the change, prove it, file the PR with `pr`, babysit it with `babysit-pr`, and merge once the merge gate passes.
+
 ### Writing
 
 Documents an agent produces: for a model to read, or for a human to.
