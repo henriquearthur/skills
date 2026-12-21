@@ -1,0 +1,3 @@
+interface:
+  display_name: "Model Tiers"
+  short_description: "Pick the model and reasoning effort for a task by tiers"

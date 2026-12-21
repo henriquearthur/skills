@@ -17,4 +17,4 @@ description: Ship finished work as a Pull or Merge Request. Use when creating a 
 
 ## Babysit
 
-Once the PR/MR is open, follow the `babysit-pr` skill.
+Once the PR/MR is open, call the Skill tool with `babysit-pr`.
