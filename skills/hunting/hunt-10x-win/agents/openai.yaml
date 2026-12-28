@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hunt 10x Win"
+  short_description: "Send another Opus thread after a hidden 10x performance win and keep it hunting."
+policy:
+  allow_implicit_invocation: false

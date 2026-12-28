@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hunt Tests"
+  short_description: "Purge slow, flaky and junk tests in one PR with before and after numbers."
+policy:
+  allow_implicit_invocation: false

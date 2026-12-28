@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hunt Slop"
+  short_description: "Audit every source and test file for LLM slop and report what can go, without changing code."
+policy:
+  allow_implicit_invocation: false

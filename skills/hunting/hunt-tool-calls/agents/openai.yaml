@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hunt Tool Calls"
+  short_description: "Find slow tool calls and time spent waiting across my machines, and open PRs for the wins."
+policy:
+  allow_implicit_invocation: false

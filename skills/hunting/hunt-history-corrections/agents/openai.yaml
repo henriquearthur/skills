@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hunt History Corrections"
+  short_description: "Turn the corrections I repeated across recent sessions into short, checked rules."
+policy:
+  allow_implicit_invocation: false

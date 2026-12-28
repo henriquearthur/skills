@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hunt CI"
+  short_description: "Make CI at least 2x faster, aiming for 4x, and open ranked PRs for the wins."
+policy:
+  allow_implicit_invocation: false
