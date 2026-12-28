@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hunt Compute"
+  short_description: "Find where CPU, RAM and compute held us back across my machines, and open PRs for the wins."
+policy:
+  allow_implicit_invocation: false

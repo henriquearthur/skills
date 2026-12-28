@@ -68,6 +68,30 @@ Documents an agent produces: for a model to read, or for a human to.
 
 - **[atomic-docs](./skills/writing/atomic-docs/SKILL.md)** — Build documentation as a graph of atoms: one reader need each, canonical for the facts it owns, reachable from a thin index. Use it to restructure monolithic or fragmented docs, organise agent context for selective retrieval, or audit a doc set for scope, duplication, discoverability, and drift.
 
+### Hunting
+
+Sweeping a codebase, or your own session history, for wins.
+
+**User-invoked**
+
+- **[hunt-100x-faster](./skills/hunting/hunt-100x-faster/SKILL.md)** — Make an app 100x faster: measure it, find what takes the most time, and rethink that part instead of tuning around it.
+
+- **[hunt-10x-win](./skills/hunting/hunt-10x-win/SKILL.md)** — Send another thread after a "hidden" 10x performance win, and keep telling it that it hasn't found the right one yet.
+
+- **[hunt-ci](./skills/hunting/hunt-ci/SKILL.md)** — Make CI at least 2x faster, aiming for 4x, with one ranked PR per win stating time saved, cost saved, and risk.
+
+- **[hunt-compute](./skills/hunting/hunt-compute/SKILL.md)** — Audit your session history for work bottlenecked by CPU, RAM, or compute, and open ranked PRs for the wins.
+
+- **[hunt-history-corrections](./skills/hunting/hunt-history-corrections/SKILL.md)** — Turn the corrections you keep repeating to your agent into short rules, each checked against the real mistake.
+
+- **[hunt-slop](./skills/hunting/hunt-slop/SKILL.md)** — Read every source and test file against a catalog of LLM slop, and report what can go. Changes no code.
+
+- **[hunt-tests](./skills/hunting/hunt-tests/SKILL.md)** — Purge slow, flaky, and junk tests in one PR with before and after numbers, keeping the ones that caught real mistakes.
+
+- **[hunt-time-wasted](./skills/hunting/hunt-time-wasted/SKILL.md)** — Find everything that costs money or makes users wait, try to disprove each idea, and ship one small PR per survivor.
+
+- **[hunt-tool-calls](./skills/hunting/hunt-tool-calls/SKILL.md)** — Audit your session history for slow tool calls and time spent waiting, and open ranked PRs for the wins.
+
 ## Credits
 
 Inspired by [mattpocock/skills](https://github.com/mattpocock/skills) — the shape of this repo, and the user-invoked / model-invoked split I use to organise it, both come from there. Go read his too.

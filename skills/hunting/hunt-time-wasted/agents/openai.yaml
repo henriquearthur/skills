@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hunt Time Wasted"
+  short_description: "Find everything that costs us or makes users wait, and ship one small PR per proven win."
+policy:
+  allow_implicit_invocation: false

@@ -1,0 +1,5 @@
+interface:
+  display_name: "Hunt 100x Faster"
+  short_description: "Make this app 100x faster by rethinking what takes the most time."
+policy:
+  allow_implicit_invocation: false
