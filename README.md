@@ -96,6 +96,8 @@ Sweeping a codebase, or your own session history, for wins.
 
 Inspired by [mattpocock/skills](https://github.com/mattpocock/skills) — the shape of this repo, and the user-invoked / model-invoked split I use to organise it, both come from there. Go read his too.
 
+The `hunt-*` skills are inspired by tweets from [Theo Browne](https://x.com/theo).
+
 ## License
 
 [MIT](./LICENSE) — do whatever you want with them.
